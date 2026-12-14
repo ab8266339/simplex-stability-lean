@@ -1,0 +1,204 @@
+{
+  "counts": {
+    "def": 12,
+    "theorem": 25
+  },
+  "dependencies": {
+    "SimplexEnergy.Boundary.beta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.beta_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.dFour_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.dThree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.dThree_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.dTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.eliminate_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.five_negative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.fourth_moment_pointwise": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.message_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.six_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.theta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Boundary.theta_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.increasing_weight_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.nonpositive_start": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.rescale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.score": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.score_strictAnti": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.tilt_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.tilted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Crossing.unique_positive_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.center_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.gramError": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.lift_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.lifted_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.lifted_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.slack_squares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Individual.unused": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Redistribution.centered_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Redistribution.pair_square_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Redistribution.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Redistribution.shift_centered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Redistribution.shift_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SimplexEnergy.Redistribution.shift_symmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean": "4.31.0",
+  "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "source_sha256": {
+    "SimplexEnergy.lean": "81a1c53b70e99e65ce11e432610bf6af27177e810a51daaba4ba343eb7340769",
+    "SimplexEnergy/Boundary.lean": "3e7e9fa4d6c069d4f47ba62122a26996ee4fdbe4bedd69199643cb1ecda3101d",
+    "SimplexEnergy/Crossing.lean": "ff149c82d4ed424d05dc18154367dad4c6193cfc71325a4164d2efdfade0011d",
+    "SimplexEnergy/Individual.lean": "4d7c2bd4c35636e8106efe1c42c5b774f6ff32287bfb72ec563cd1e0cc7e1738",
+    "SimplexEnergy/Redistribution.lean": "53d8c6d54a662ef01982e9ec68300dbc99f216ad1290645b6e1e66d35c2831b8"
+  },
+  "trust_level": 0,
+  "warnings_as_errors": true
+}
